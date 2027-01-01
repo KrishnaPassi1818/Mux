@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM lukemathwalker/cargo-chef:0.1.71-rust-1.85.1-slim-bookworm AS chef
+FROM lukemathwalker/cargo-chef:0.1.79-rust-1.100.1-slim-bookworm AS chef
 
 FROM chef AS planner
 WORKDIR /app/router
